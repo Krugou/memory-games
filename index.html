@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRAIN MAYHEM 🧠 Memory games by Krugou</title>
+<meta name="description" content="Memory games that make your neurons do backflips.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+<style>
+:root{--bg:#2a0a4a;--a:#ff4fd8;--b:#ffe14d}
+*{box-sizing:border-box}
+html[lang=en] [lang=fi],html[lang=fi] span[lang=en]{display:none}
+body{margin:0;font:17px/1.5 "Trebuchet MS",system-ui,sans-serif;color:#fff;background:var(--bg) radial-gradient(circle at 20% 0,color-mix(in srgb,var(--a) 35%,transparent),transparent 45%),radial-gradient(circle at 90% 20%,color-mix(in srgb,var(--b) 25%,transparent),transparent 40%);background-color:var(--bg);min-height:100vh}
+main{max-width:1000px;margin:auto;padding:16px}
+a{color:#fff}
+.top{display:flex;justify-content:space-between;gap:8px;align-items:center}
+button{font:inherit;font-weight:700;color:#fff;background:#0006;border:2px solid var(--b);border-radius:99px;padding:6px 16px;cursor:pointer}
+h1{font-size:clamp(2.4rem,11vw,5.5rem);line-height:1.02;text-align:center;margin:24px 0 8px;color:var(--b);text-shadow:4px 4px 0 var(--a);transform:rotate(-2deg);overflow-wrap:anywhere}
+.lead{text-align:center;font-size:1.25rem;margin:0 0 20px}
+.how{background:#0006;border:2px dashed var(--b);border-radius:16px;padding:12px 16px}
+.jump{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:20px 0}
+.jump a{flex:1 1 260px;text-align:center;text-decoration:none;font-weight:800;font-size:1.2rem;padding:14px;border-radius:18px;background:var(--a);color:#14001f;box-shadow:0 5px 0 var(--b)}
+ul{list-style:none;padding:0;display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+li{display:flex;flex-direction:column;background:#000a;border:3px solid var(--a);border-radius:22px;padding:18px}
+li:nth-child(even){border-color:var(--b)}
+li img{border-radius:14px}
+h2{margin:10px 0 0;font-size:1.3rem}
+.hype{font-weight:800;color:var(--b);font-size:1.1rem}
+.go{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:auto}
+.go .main{background:var(--b);color:#14001f;font-weight:800;text-decoration:none;border-radius:99px;padding:8px 18px}
+a:focus-visible,button:focus-visible{outline:4px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){
+li,.jump a,.go .main{transition:transform .15s}
+li:hover{transform:rotate(-1.5deg) scale(1.03)}
+li:nth-child(even):hover{transform:rotate(1.5deg) scale(1.03)}
+.jump a:hover,.go .main:hover{transform:scale(1.07) rotate(1deg)}
+h1{animation:wob 3s ease-in-out infinite}
+@keyframes wob{50%{transform:rotate(2deg) scale(1.03)}}
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><a href="https://krugou.github.io/projects">🏠 Krugou</a><button type="button" id="lang">Suomeksi</button></div>
+  <h1><span lang="en">BRAIN MAYHEM</span><span lang="fi">AIVOMYLLÄKKÄ</span></h1>
+  <p class="lead">🧠 <span lang="en">Memory games that make your neurons do backflips.</span><span lang="fi">Muistipelejä, jotka saavat neuronit tekemään voltteja.</span> 🧠</p>
+  <nav class="jump" aria-label="More listings">
+    <a href="https://krugou.github.io/browser-games/">⬅️ 🕹️ <span lang="en">Games</span><span lang="fi">Pelit</span></a>
+    <a href="https://krugou.github.io/lively-wallpapers/">🌌 <span lang="en">Lively wallpapers</span><span lang="fi">Lively-taustakuvat</span> ➡️</a>
+  </nav>
+  <ul>
+    <li>
+      <img src="https://krugou.github.io/icons/countthosenumbers.svg" alt="" width="56" height="56" loading="lazy">
+      <h2>Count Those Numbers</h2>
+      <p class="hype"><span lang="en">Numbers are flying at your face. CATCH THEM.</span><span lang="fi">Numerot lentävät päin naamaa. NAPPAA NE.</span></p>
+      <p><span lang="en">Remember and calculate number sequences that keep getting faster. Three difficulty levels and three visual styles, works on phones and desktops, playable offline, with your top 10 scores kept on the device.</span><span lang="fi">Muista ja laske lukujonoja, jotka nopeutuvat koko ajan. Kolme vaikeustasoa ja kolme tyyliä, toimii puhelimella ja tietokoneella myös offline-tilassa. Kymmenen parasta tulosta tallentuvat laitteelle.</span></p>
+      <div class="go">
+        <a class="main" href="https://krugou.github.io/countthosenumbers/"><span lang="en">🚀 PLAY!</span><span lang="fi">🚀 PELAA!</span></a>
+        <a href="https://github.com/Krugou/countthosenumbers"><span lang="en">Code</span><span lang="fi">Koodi</span></a>
+      </div>
+    </li>
+    <li>
+      <img src="https://krugou.github.io/icons/spatial-span.svg" alt="" width="56" height="56" loading="lazy">
+      <h2>Spatial Span</h2>
+      <p class="hype"><span lang="en">The blocks blink. Your brain sweats. Do it again!</span><span lang="fi">Palikat vilkkuvat. Aivot hikoilevat. Uudestaan!</span></p>
+      <p><span lang="en">Watch the blocks light up and tap them back in the same order or backwards. You start with three blocks and can go longer as you succeed. Practice mode allows one replay per round.</span><span lang="fi">Katso, missä järjestyksessä palikat syttyvät, ja toista järjestys etu- tai takaperin. Aloitat kolmesta palikasta ja voit pidentää sarjaa onnistuessasi. Harjoittelutilassa sarjan voi katsoa kerran uudelleen.</span></p>
+      <div class="go">
+        <a class="main" href="https://krugou.github.io/spatial-span/"><span lang="en">🚀 PLAY!</span><span lang="fi">🚀 PELAA!</span></a>
+        <a href="https://github.com/Krugou/spatial-span"><span lang="en">Code</span><span lang="fi">Koodi</span></a>
+      </div>
+    </li>
+    <li>
+      <img src="https://krugou.github.io/icons/dual-n-back.svg" alt="" width="56" height="56" loading="lazy">
+      <h2>Dual N-Back</h2>
+      <p class="hype"><span lang="en">Eyes AND ears at once? Absolute mayhem.</span><span lang="fi">Silmät JA korvat yhtä aikaa? Täysi kaaos.</span></p>
+      <p><span lang="en">Each trial lights a square and speaks a letter. React when the position or the letter matches the one N turns ago. Playable with the keys A and L.</span><span lang="fi">Joka kierroksella syttyy ruutu ja kuuluu kirjain. Reagoi, kun paikka tai kirjain on sama kuin N kierrosta sitten. Pelattavissa A- ja L-näppäimillä.</span></p>
+      <div class="go">
+        <a class="main" href="https://krugou.github.io/dual-n-back/"><span lang="en">🚀 PLAY!</span><span lang="fi">🚀 PELAA!</span></a>
+        <a href="https://github.com/Krugou/dual-n-back"><span lang="en">Code</span><span lang="fi">Koodi</span></a>
+      </div>
+    </li>
+    <li>
+      <img src="https://krugou.github.io/icons/shift-and-stroop.svg" alt="" width="56" height="56" loading="lazy">
+      <h2>Shift and Stroop</h2>
+      <p class="hype"><span lang="en">The word says RED. It is blue. Good luck!</span><span lang="fi">Sanassa lukee PUNAINEN. Se on sininen. Onnea!</span></p>
+      <p><span lang="en">Two drills: answer the ink colour or the written word as the rule changes, and switch between naming a shape and telling odd from even. Measures your switch cost.</span><span lang="fi">Kaksi harjoitusta: vastaa musteen väri tai kirjoitettu sana säännön vaihtuessa, ja vaihtele muodon ja parillisuuden välillä. Mittaa sääntövaihdon hinnan.</span></p>
+      <div class="go">
+        <a class="main" href="https://krugou.github.io/shift-and-stroop/"><span lang="en">🚀 PLAY!</span><span lang="fi">🚀 PELAA!</span></a>
+        <a href="https://github.com/Krugou/shift-and-stroop"><span lang="en">Code</span><span lang="fi">Koodi</span></a>
+      </div>
+    </li>
+  </ul>
+  <nav class="jump" aria-label="More listings">
+    <a href="https://krugou.github.io/browser-games/">⬅️ 🕹️ <span lang="en">Games</span><span lang="fi">Pelit</span></a>
+    <a href="https://krugou.github.io/lively-wallpapers/">🌌 <span lang="en">Lively wallpapers</span><span lang="fi">Lively-taustakuvat</span> ➡️</a>
+  </nav>
+</main>
+<script>
+const button = document.getElementById('lang');
+const show = (lang) => {
+  document.documentElement.lang = lang;
+  button.textContent = lang === 'en' ? 'Suomeksi' : 'In English';
+};
+let saved;
+try { saved = localStorage.getItem('lang'); } catch {}
+show(saved === 'en' || saved === 'fi' ? saved : navigator.language.startsWith('fi') ? 'fi' : 'en');
+button.onclick = () => {
+  show(document.documentElement.lang === 'en' ? 'fi' : 'en');
+  try { localStorage.setItem('lang', document.documentElement.lang); } catch {}
+};
+</script>
+</body>
+</html>
